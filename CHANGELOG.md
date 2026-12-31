@@ -1,5 +1,32 @@
 # Changelog
 
+## [0.2.0](https://github.com/rafalmasiarek/php-dashboard-kit-addon-mail-tracking/compare/v0.1.5...v0.2.0) (2026-12-31)
+
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** requires rafalmasiarek/dashboard-kit ^7.0 and PHP ^8.3.
+
+### Bug Fixes
+
+* complete license metadata for BUSL-1.1 ([#12](https://github.com/rafalmasiarek/php-dashboard-kit-addon-mail-tracking/issues/12)) ([d598bd5](https://github.com/rafalmasiarek/php-dashboard-kit-addon-mail-tracking/commit/d598bd5bd242ed47bd334c684f373399687cfb9d))
+* complete truncated sentence in MailTrackingAddon docblock ([#14](https://github.com/rafalmasiarek/php-dashboard-kit-addon-mail-tracking/issues/14)) ([3cf732b](https://github.com/rafalmasiarek/php-dashboard-kit-addon-mail-tracking/commit/3cf732b6749f4399a038280a02db91a5bab8c9c9))
+* rename includes to footer_includes in README.yml ([#15](https://github.com/rafalmasiarek/php-dashboard-kit-addon-mail-tracking/issues/15)) ([bf5b34e](https://github.com/rafalmasiarek/php-dashboard-kit-addon-mail-tracking/commit/bf5b34e81c4b66f88df130682d30cdc0aeb67b93))
+* render license_contact as a markdown link via license_footer ([#16](https://github.com/rafalmasiarek/php-dashboard-kit-addon-mail-tracking/issues/16)) ([ee9de3e](https://github.com/rafalmasiarek/php-dashboard-kit-addon-mail-tracking/commit/ee9de3ef86e1365c45f5e958c0d7a18186bea63c))
+
+
+### Miscellaneous Chores
+
+* **deps:** bump actions/checkout from 4 to 7 ([b15293f](https://github.com/rafalmasiarek/php-dashboard-kit-addon-mail-tracking/commit/b15293fd644aa6cab996c2bc8552fb899ff809a4))
+* **deps:** bump actions/checkout from 4 to 7 ([bd287f2](https://github.com/rafalmasiarek/php-dashboard-kit-addon-mail-tracking/commit/bd287f2c8863ac64135f1d79d6b03eb1b791913f))
+* **deps:** bump stefanzweifel/git-auto-commit-action from 5 to 7 ([8469016](https://github.com/rafalmasiarek/php-dashboard-kit-addon-mail-tracking/commit/84690168c84e5451dc6de1de3fe73ce41c8a54dc))
+* **deps:** bump stefanzweifel/git-auto-commit-action from 5 to 7 ([e8619d3](https://github.com/rafalmasiarek/php-dashboard-kit-addon-mail-tracking/commit/e8619d34d8759b2dd3630fc7da4815f663ffa3c1))
+
+
+### Build System
+
+* **deps:** require dashboard-kit 7 and PHP 8.3 ([743106b](https://github.com/rafalmasiarek/php-dashboard-kit-addon-mail-tracking/commit/743106b760e61bf9d32994e20ba4584d9326e0fb))
+
 ## [0.1.5](https://github.com/rafalmasiarek/php-dashboard-kit-addon-mail-tracking/compare/v0.1.4...v0.1.5) (2026-11-02)
 
 
